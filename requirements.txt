@@ -1,0 +1,10 @@
+mesa
+toml
+plotly
+numpy
+ipykernel
+nbformat
+pandas
+scipy
+networkx
+matplotlib
